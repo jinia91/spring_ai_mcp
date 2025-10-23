@@ -4,12 +4,13 @@ import jakarta.persistence.Entity
 import jakarta.persistence.GeneratedValue
 import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
+import org.springframework.context.annotation.Description
 
 @Entity
-class Game(
+data class Game(
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
-    var id: Long,
+    var id: Long?,
     var title: String,
-    var url: String,
+    var description: String,
 )
